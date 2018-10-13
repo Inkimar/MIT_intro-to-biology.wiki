@@ -20,5 +20,12 @@ lection -> 'code of arms' : 'ritar en triangel'
 'Familiar resemblance'
 'Buchner'
 
-## Gregor Mendel (1822-1884)
+## Gregor Mendel (1822-1884) 
 * the origin of Mendel
+* Brno capital of Moravia - Habsburg Empire (1526-1804) - Brno in todays Czeck. 
+* economics, better plants and better animals ' returns on investment'
+* better fruit-trees, better sheep (Dishley sheep)
+* Hempel and CF Napp (Abbot of the Augustianian Monastery in Brno)
+
+## Mendels Experiments
+
