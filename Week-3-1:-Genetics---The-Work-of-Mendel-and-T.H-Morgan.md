@@ -37,6 +37,10 @@ lection -> 'code of arms' : 'ritar en triangel'
 * He makes a (4) **Model**
 * Guessing round (AA) and wrinkle (aa) -> AA+aa -> round pea (Aa) ->
 * four possible combination : AA, Aa, aA, aa -> round, round, round, wrinkle .... explains the ratio ..
+* now go make a prediction based on your model, 'what if you self cross them' (AA,Aa, aA, aa)
+* AA -> all of its progeny , should be round. aa -> all of its progeny , should be wrinkled
+* Aa and aA ( the round ) - 2/3 will be round in the first generation ....
+* (5) Makes a prediction
 
 
 
