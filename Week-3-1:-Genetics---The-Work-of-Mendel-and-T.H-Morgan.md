@@ -56,7 +56,14 @@ Gene and Allele
 * Heterozygous, meaning different, Aa
 * **Phenotype** , means appearance ( a trait ) ; Green pea colour is a phenotype, which phenotype is dominant, round is dominant of wrinkle
 
+### Questions:
 What is Big A -> It is an Allele!
 What is Big A -> it's a genotype, a Homozygous genotype
+
+Phenotypes are dominant or recessive
+Q: The Phenotype round, is that dominant or recessive ?
+A: it is dominant.
+
+
 
 
