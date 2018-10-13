@@ -28,4 +28,6 @@ lection -> 'code of arms' : 'ritar en triangel'
 * Hempel and CF Napp (Abbot of the Augustianian Monastery in Brno)
 
 ## Mendels Experiments
+* 'He did the controls first' , 'what did he except if he hadn't bred them together', 34 varieties of **pies**
+* He bred the pies, see if they transmitted their traits faithfully.
 
