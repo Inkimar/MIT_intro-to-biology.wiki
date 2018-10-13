@@ -17,4 +17,8 @@ lection -> 'code of arms' : 'ritar en triangel'
 1. Mendel’s laws of inheritance.
 2. relationship of Mendelian inheritance to meiosis.
 
-## Gregor Mendel
+'Familiar resemblance'
+'Buchner'
+
+## Gregor Mendel (1822-1884)
+* the origin of Mendel
