@@ -64,6 +64,11 @@ Phenotypes are dominant or recessive
 Q: The Phenotype round, is that dominant or recessive ?
 A: it is dominant.
 
+Questions:
+Q1 : Which term best completes the following statements.
+A true-breeding organism is ________________. -> **Homozygote**!
 
+Q2: When a tall plant (AA) is crossed to a short plant (aa), and all of the many offspring are tall, then you can conclude that 
+A : The tall phenotype is dominant to the short phenotype!
 
 
