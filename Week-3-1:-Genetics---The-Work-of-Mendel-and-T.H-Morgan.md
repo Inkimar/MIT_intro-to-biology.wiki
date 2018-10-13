@@ -9,9 +9,9 @@ course bullets,
 my note,* [Gregor Mendel](https://sv.wikipedia.org/wiki/Gregor_Mendel) (1822-1884)
 ** [Meiosis] (https://en.wikipedia.org/wiki/Meiosis) ; " is a specialized type of cell division that reduces the chromosome number by half"
 
-lection -> 'code of arms' : 'ritar en triangel'
+-> 'code of arms' : 'ritar en triangel'
 * function -> biochemistry -> Proteins
-* the compelmentary way "the organism minus one component, we look at mutants" 
+* the complementary way "the organism minus one component, we look at mutants" 
 * function -> genetics -> Genes
 
 1. Mendel’s laws of inheritance.
@@ -43,5 +43,20 @@ lection -> 'code of arms' : 'ritar en triangel'
 * (5) Makes a prediction
 
 
+## Definition of Genetics Terms
+
+Gene and Allele 
+
+* Gene , Discrete factors of inheritance
+* Allele, Alternative types of gene: A, a( alternative types of gene)
+* - 2 alleles for each gene
+* **Genotype** : 2 alleles carried by the organism at a particular gene
+* there are certain types of Genotypes (Homozygous,Heterozygous)
+* Homozygous  -> either AA or aa
+* Heterozygous, meaning different, Aa
+* **Phenotype** , means appearance ( a trait ) ; Green pea colour is a phenotype, which phenotype is dominant, round is dominant of wrinkle
+
+What is Big A -> It is an Allele!
+What is Big A -> it's a genotype, a Homozygous genotype
 
 
