@@ -28,6 +28,11 @@ lection -> 'code of arms' : 'ritar en triangel'
 * Hempel and CF Napp (Abbot of the Augustianian Monastery in Brno)
 
 ## Mendels Experiments
-* 'He did the controls first' , 'what did he except if he hadn't bred them together', 34 varieties of **pies**
+* (1) 'He did the controls first' , 'what did he except if he hadn't bred them together', 34 varieties of **pies**
 * He bred the pies, see if they transmitted their traits faithfully.
+* he has 1 traits - pea shape (give seeds that are round, give seed that are wrinkled)  + pea color + 
+* after the controls, he sets up the (2) experiment - he crosses 'round' and 'wrinkles' 
+* F for Filial; F0, F1, F2 -> _No blending_ inheritance in F1, total domination of round -> But in F2 he sees some round and some wrinkled .... 
+* (3) Counting
+
 
